@@ -114,3 +114,17 @@ DATABASE_URL=mysql+pymysql://user:pass@localhost/taskflow
 ```
 
 并安装对应驱动：`pip install psycopg2-binary` 或 `pip install pymysql`
+
+<img width="710" height="446" alt="image" src="https://github.com/user-attachments/assets/ec9dd89d-6747-410f-803b-fd7fcd946162" />
+
+<img width="1280" height="596" alt="image" src="https://github.com/user-attachments/assets/0ce0a8ba-dc57-47dd-8664-9194dcb0b704" />
+
+<img width="1279" height="603" alt="ecd29b1f-e77a-408b-abe4-110f838a8438" src="https://github.com/user-attachments/assets/02f23ca1-bc48-45fb-adb0-eb904a3e5264" />
+
+<img width="1272" height="598" alt="image" src="https://github.com/user-attachments/assets/0840ea18-99ca-444e-b6b0-0ed75e7465ee" />
+
+<img width="1091" height="603" alt="image" src="https://github.com/user-attachments/assets/76889139-b6bf-4daa-bf2a-1f7b0dccea0e" />
+
+<img width="1276" height="597" alt="image" src="https://github.com/user-attachments/assets/0b326c3e-5a84-4b0e-89f6-65cbadd2686d" />
+
+
